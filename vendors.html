@@ -1,20 +1,146 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Pappy Receive | Vendors</title><link rel="stylesheet" href="style.css"></head><body><div class="app-shell">
-<aside class="sidebar">
-<div class="brand"><div class="brand-mark">P</div><div><strong>Pappy</strong><span>Receive</span></div></div>
-<nav>
-<a class="nav-link " href="index.html"><span>⌂</span> Dashboard</a>
-<a class="nav-link " href="track.html"><span>⌕</span> Track a package</a>
-<a class="nav-link " href="packages.html"><span>▣</span> My packages</a>
-<a class="nav-link active" href="vendors.html"><span>♧</span> Vendors</a>
-<a class="nav-link " href="create-shipment.html"><span>＋</span> Create shipment</a>
-</nav>
-<div class="sidebar-help"><div class="help-icon">?</div><strong>Need help?</strong><p>Talk to the Pappy Receive support team.</p><button class="ghost-btn">Contact support</button></div>
-<div class="profile-mini"><div class="avatar">IO</div><div><strong>Israel Obk</strong><span>Customer account</span></div><button>•••</button></div>
-</aside>
-<main class="main"><header class="topbar"><button class="mobile-menu" id="mobileMenu">☰</button><div class="crumb">Pappy Receive <span>/</span> Vendors</div><div class="top-actions"><button class="icon-btn">♧<i></i></button><div class="top-avatar">IO</div></div></header><div class="page"><div class="page-title"><div><p class="eyebrow">VENDOR NETWORK</p><h1>Your vendors</h1><p class="subtitle">See the businesses sending goods through your Pappy Receive account.</p></div><button class="btn">＋ Add vendor</button></div>
-<div class="grid three">
-<div class="card vendor-card"><div class="vendor-logo orange">K</div><div><strong>Kenny Stores</strong><span>3 active packages · 18 total</span></div><b>→</b></div>
-<div class="card vendor-card"><div class="vendor-logo blue">M</div><div><strong>Market Hub</strong><span>1 active package · 11 total</span></div><b>→</b></div>
-<div class="card vendor-card"><div class="vendor-logo green">O</div><div><strong>Ola Fashion</strong><span>2 active packages · 9 total</span></div><b>→</b></div>
-</div>
-<div class="card" style="margin-top:18px"><p class="section-label">VENDOR ACTIVITY</p><h2 style="margin:0 0 14px;font-size:20px">Recent vendor shipments</h2><div class="table-wrap"><table class="table"><thead><tr><th>VENDOR</th><th>PACKAGES</th><th>ACTIVE</th><th>LAST SHIPMENT</th><th></th></tr></thead><tbody><tr><td><strong>Kenny Stores</strong></td><td>18</td><td>3</td><td>Today, 9:42 AM</td><td><a class="link" href="packages.html">View</a></td></tr><tr><td><strong>Market Hub</strong></td><td>11</td><td>1</td><td>Dec 15, 11:07 AM</td><td><a class="link" href="packages.html">View</a></td></tr><tr><td><strong>Ola Fashion</strong></td><td>9</td><td>2</td><td>Yesterday, 4:18 PM</td><td><a class="link" href="packages.html">View</a></td></tr></tbody></table></div></div></div><footer>© 2026 Pappy Receive · Simple goods movement for Nigerian businesses.</footer></main></div><div class="mobile-nav"><a class="" href="index.html">⌂<span>Home</span></a><a class="" href="track.html">⌕<span>Track</span></a><a class="" href="packages.html">▣<span>Packages</span></a><a class="active" href="vendors.html">♧<span>Vendors</span></a></div><script src="script.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <title>Pappy Receive | Vendors</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-mark">P</div>
+          <div><strong>Pappy</strong><span>Receive</span></div>
+        </div>
+        <nav>
+          <a class="nav-link" href="index.html"><span>⌂</span> Dashboard</a>
+          <a class="nav-link" href="track.html"
+            ><span>⌕</span> Track a package</a
+          >
+          <a class="nav-link" href="packages.html"
+            ><span>▣</span> My packages</a
+          >
+          <a class="nav-link active" href="vendors.html"
+            ><span>♧</span> Vendors</a
+          >
+          <a class="nav-link" href="create-shipment.html"
+            ><span>＋</span> Create shipment</a
+          >
+        </nav>
+        <div class="sidebar-help">
+          <div class="help-icon">?</div>
+          <strong>Need help?</strong>
+          <p>Talk to the Pappy Receive support team.</p>
+          <button class="ghost-btn">Contact support</button>
+        </div>
+        <div class="profile-mini">
+          <div class="avatar">IO</div>
+          <div><strong>Israel Obk</strong><span>Customer account</span></div>
+          <button>•••</button>
+        </div>
+      </aside>
+      <main class="main">
+        <header class="topbar">
+          <button class="mobile-menu" id="mobileMenu">☰</button>
+          <div class="crumb">Pappy Receive <span>/</span> Vendors</div>
+          <div class="top-actions">
+            <button class="icon-btn">♧<i></i></button>
+            <div class="top-avatar">IO</div>
+          </div>
+        </header>
+        <div class="page">
+          <div class="page-title">
+            <div>
+              <p class="eyebrow">VENDOR NETWORK</p>
+              <h1>Your vendors</h1>
+              <p class="subtitle">
+                See the businesses sending goods through your Pappy Receive
+                account.
+              </p>
+            </div>
+            <button class="btn">＋ Add vendor</button>
+          </div>
+          <div class="grid three">
+            <div class="card vendor-card">
+              <div class="vendor-logo orange">K</div>
+              <div>
+                <strong>Kenny Stores</strong
+                ><span>3 active packages · 18 total</span>
+              </div>
+              <b>→</b>
+            </div>
+            <div class="card vendor-card">
+              <div class="vendor-logo blue">M</div>
+              <div>
+                <strong>Market Hub</strong
+                ><span>1 active package · 11 total</span>
+              </div>
+              <b>→</b>
+            </div>
+            <div class="card vendor-card">
+              <div class="vendor-logo green">O</div>
+              <div>
+                <strong>Ola Fashion</strong
+                ><span>2 active packages · 9 total</span>
+              </div>
+              <b>→</b>
+            </div>
+          </div>
+          <div class="card" style="margin-top: 18px">
+            <p class="section-label">VENDOR ACTIVITY</p>
+            <h2 style="margin: 0 0 14px; font-size: 20px">
+              Recent vendor shipments
+            </h2>
+            <div class="table-wrap">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th>VENDOR</th>
+                    <th>PACKAGES</th>
+                    <th>ACTIVE</th>
+                    <th>LAST SHIPMENT</th>
+                    <th></th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Kenny Stores</strong></td>
+                    <td>18</td>
+                    <td>3</td>
+                    <td>Today, 9:42 AM</td>
+                    <td><a class="link" href="packages.html">View</a></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Market Hub</strong></td>
+                    <td>11</td>
+                    <td>1</td>
+                    <td>Dec 15, 11:07 AM</td>
+                    <td><a class="link" href="packages.html">View</a></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Ola Fashion</strong></td>
+                    <td>9</td>
+                    <td>2</td>
+                    <td>Yesterday, 4:18 PM</td>
+                    <td><a class="link" href="packages.html">View</a></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+        <footer>
+          © 2026 Pappy Receive · Simple goods movement for Nigerian businesses.
+        </footer>
+      </main>
+    </div>
+    <div class="mobile-nav">
+      <a class="" href="index.html">⌂<span>Home</span></a
+      ><a class="" href="track.html">⌕<span>Track</span></a
+      ><a class="" href="packages.html">▣<span>Packages</span></a
+      ><a class="active" href="vendors.html">♧<span>Vendors</span></a>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,21 +1,150 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Pappy Receive | My packages</title><link rel="stylesheet" href="style.css"></head><body><div class="app-shell">
-<aside class="sidebar">
-<div class="brand"><div class="brand-mark">P</div><div><strong>Pappy</strong><span>Receive</span></div></div>
-<nav>
-<a class="nav-link " href="index.html"><span>⌂</span> Dashboard</a>
-<a class="nav-link " href="track.html"><span>⌕</span> Track a package</a>
-<a class="nav-link active" href="packages.html"><span>▣</span> My packages</a>
-<a class="nav-link " href="vendors.html"><span>♧</span> Vendors</a>
-<a class="nav-link " href="create-shipment.html"><span>＋</span> Create shipment</a>
-</nav>
-<div class="sidebar-help"><div class="help-icon">?</div><strong>Need help?</strong><p>Talk to the Pappy Receive support team.</p><button class="ghost-btn">Contact support</button></div>
-<div class="profile-mini"><div class="avatar">IO</div><div><strong>Israel Obk</strong><span>Customer account</span></div><button>•••</button></div>
-</aside>
-<main class="main"><header class="topbar"><button class="mobile-menu" id="mobileMenu">☰</button><div class="crumb">Pappy Receive <span>/</span> My packages</div><div class="top-actions"><button class="icon-btn">♧<i></i></button><div class="top-avatar">IO</div></div></header><div class="page"><div class="page-title"><div><p class="eyebrow">PACKAGE MANAGEMENT</p><h1>My packages</h1><p class="subtitle">Keep track of every good moving through Pappy Receive.</p></div><a class="btn" href="create-shipment.html">＋ New shipment</a></div>
-<div class="grid four"><div class="card stat-card"><div class="stat-number">08</div><div class="stat-label">All packages</div></div><div class="card stat-card"><div class="stat-number">03</div><div class="stat-label">In transit</div></div><div class="card stat-card"><div class="stat-number">02</div><div class="stat-label">At hub</div></div><div class="card stat-card"><div class="stat-number">02</div><div class="stat-label">Delivered</div></div></div>
-<div class="card" style="margin-top:18px"><div class="page-title"><div><p class="section-label">ALL PACKAGES</p><h2 style="margin:0;font-size:20px">Package history</h2></div><button class="btn secondary">Filter ▾</button></div><div class="table-wrap"><table class="table"><thead><tr><th>TRACKING ID</th><th>GOODS</th><th>VENDOR</th><th>DATE</th><th>STATUS</th><th></th></tr></thead><tbody>
-<tr><td><strong>PPR-2026-10482</strong></td><td>12 cartons of provisions</td><td>Kenny Stores</td><td>Today</td><td><span class="status green">In transit</span></td><td><a class="link" href="track.html">Track</a></td></tr>
-<tr><td><strong>PPR-2026-10471</strong></td><td>Fashion items · 2 bags</td><td>Ola Fashion</td><td>Yesterday</td><td><span class="status orange">At hub</span></td><td><a class="link" href="track.html">Track</a></td></tr>
-<tr><td><strong>PPR-2026-10433</strong></td><td>Phone accessories · 1 carton</td><td>Market Hub</td><td>Dec 15</td><td><span class="status green">Ready</span></td><td><a class="link" href="track.html">Track</a></td></tr>
-<tr><td><strong>PPR-2026-10391</strong></td><td>Household items · 3 parcels</td><td>Kenny Stores</td><td>Dec 13</td><td><span class="status green">Delivered</span></td><td><a class="link" href="track.html">Track</a></td></tr>
-</tbody></table></div></div></div><footer>© 2026 Pappy Receive · Simple goods movement for Nigerian businesses.</footer></main></div><div class="mobile-nav"><a class="" href="index.html">⌂<span>Home</span></a><a class="" href="track.html">⌕<span>Track</span></a><a class="active" href="packages.html">▣<span>Packages</span></a><a class="" href="vendors.html">♧<span>Vendors</span></a></div><script src="script.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <title>Pappy Receive | My packages</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-mark">P</div>
+          <div><strong>Pappy</strong><span>Receive</span></div>
+        </div>
+        <nav>
+          <a class="nav-link" href="index.html"><span>⌂</span> Dashboard</a>
+          <a class="nav-link" href="track.html"
+            ><span>⌕</span> Track a package</a
+          >
+          <a class="nav-link active" href="packages.html"
+            ><span>▣</span> My packages</a
+          >
+          <a class="nav-link" href="vendors.html"><span>♧</span> Vendors</a>
+          <a class="nav-link" href="create-shipment.html"
+            ><span>＋</span> Create shipment</a
+          >
+        </nav>
+        <div class="sidebar-help">
+          <div class="help-icon">?</div>
+          <strong>Need help?</strong>
+          <p>Talk to the Pappy Receive support team.</p>
+          <button class="ghost-btn">Contact support</button>
+        </div>
+        <div class="profile-mini">
+          <div class="avatar">IO</div>
+          <div><strong>Israel Obk</strong><span>Customer account</span></div>
+          <button>•••</button>
+        </div>
+      </aside>
+      <main class="main">
+        <header class="topbar">
+          <button class="mobile-menu" id="mobileMenu">☰</button>
+          <div class="crumb">Pappy Receive <span>/</span> My packages</div>
+          <div class="top-actions">
+            <button class="icon-btn">♧<i></i></button>
+            <div class="top-avatar">IO</div>
+          </div>
+        </header>
+        <div class="page">
+          <div class="page-title">
+            <div>
+              <p class="eyebrow">PACKAGE MANAGEMENT</p>
+              <h1>My packages</h1>
+              <p class="subtitle">
+                Keep track of every good moving through Pappy Receive.
+              </p>
+            </div>
+            <a class="btn" href="create-shipment.html">＋ New shipment</a>
+          </div>
+          <div class="grid four">
+            <div class="card stat-card">
+              <div class="stat-number">08</div>
+              <div class="stat-label">All packages</div>
+            </div>
+            <div class="card stat-card">
+              <div class="stat-number">03</div>
+              <div class="stat-label">In transit</div>
+            </div>
+            <div class="card stat-card">
+              <div class="stat-number">02</div>
+              <div class="stat-label">At hub</div>
+            </div>
+            <div class="card stat-card">
+              <div class="stat-number">02</div>
+              <div class="stat-label">Delivered</div>
+            </div>
+          </div>
+          <div class="card" style="margin-top: 18px">
+            <div class="page-title">
+              <div>
+                <p class="section-label">ALL PACKAGES</p>
+                <h2 style="margin: 0; font-size: 20px">Package history</h2>
+              </div>
+              <button class="btn secondary">Filter ▾</button>
+            </div>
+            <div class="table-wrap">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th>TRACKING ID</th>
+                    <th>GOODS</th>
+                    <th>VENDOR</th>
+                    <th>DATE</th>
+                    <th>STATUS</th>
+                    <th></th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>PPR-2026-10482</strong></td>
+                    <td>12 cartons of provisions</td>
+                    <td>Kenny Stores</td>
+                    <td>Today</td>
+                    <td><span class="status green">In transit</span></td>
+                    <td><a class="link" href="track.html">Track</a></td>
+                  </tr>
+                  <tr>
+                    <td><strong>PPR-2026-10471</strong></td>
+                    <td>Fashion items · 2 bags</td>
+                    <td>Ola Fashion</td>
+                    <td>Yesterday</td>
+                    <td><span class="status orange">At hub</span></td>
+                    <td><a class="link" href="track.html">Track</a></td>
+                  </tr>
+                  <tr>
+                    <td><strong>PPR-2026-10433</strong></td>
+                    <td>Phone accessories · 1 carton</td>
+                    <td>Market Hub</td>
+                    <td>Dec 15</td>
+                    <td><span class="status green">Ready</span></td>
+                    <td><a class="link" href="track.html">Track</a></td>
+                  </tr>
+                  <tr>
+                    <td><strong>PPR-2026-10391</strong></td>
+                    <td>Household items · 3 parcels</td>
+                    <td>Kenny Stores</td>
+                    <td>Dec 13</td>
+                    <td><span class="status green">Delivered</span></td>
+                    <td><a class="link" href="track.html">Track</a></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+        <footer>
+          © 2026 Pappy Receive · Simple goods movement for Nigerian businesses.
+        </footer>
+      </main>
+    </div>
+    <div class="mobile-nav">
+      <a class="" href="index.html">⌂<span>Home</span></a
+      ><a class="" href="track.html">⌕<span>Track</span></a
+      ><a class="active" href="packages.html">▣<span>Packages</span></a
+      ><a class="" href="vendors.html">♧<span>Vendors</span></a>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
